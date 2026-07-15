@@ -1,0 +1,7 @@
+Flujo del sistema "Petición en 3 Clics":
+
+1. Un ciudadano o líder comunitario inicia sesión en la plataforma y registra una nueva causa social detallando la problemática y la solución propuesta.
+2. El sistema almacena la causa en la base de datos y genera un enlace público único para que pueda ser compartido en redes sociales o aplicaciones de mensajería.
+3. Otros ciudadanos interesados acceden al enlace, leen la propuesta y registran su apoyo digital ingresando únicamente los datos básicos permitidos.
+4. La plataforma contabiliza los apoyos en tiempo real, actualizando la barra de progreso de firmas necesarias para la causa.
+5. Una vez alcanzado el objetivo de firmas o al cerrar el periodo de la campaña, el sistema genera automáticamente un documento formal en formato PDF con la petición estructurada para ser presentado ante las autoridades competentes.

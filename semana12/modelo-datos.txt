@@ -1,0 +1,21 @@
+Modelo de datos para "Petición en 3 Clics"
+
+Entidades:
+
+Causa
+- id
+- titulo
+- descripcion
+- fecha
+
+Apoyo
+- id
+- causa_id
+- nombre
+- fecha
+
+---------------------------------------------------------
+Explicación de las entidades:
+
+- Entidad "Causa": Sirve para almacenar y organizar la información principal de cada petición ciudadana creada en la plataforma. Registra qué se está solicitando, el sustento de la demanda y la fecha de su creación.
+- Entidad "Apoyo": Sirve para registrar de manera individual cada firma o respaldo digital que recibe una causa específica. Al incluir la clave "causa_id", relaciona directamente cada firma con la petición correcta, asegurando que los apoyos se sumen de forma ordenada.
